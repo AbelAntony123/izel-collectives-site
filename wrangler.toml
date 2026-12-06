@@ -1,0 +1,10 @@
+# Izel Collectives: static site on Cloudflare Workers (static assets only)
+# Deploy: npx wrangler deploy
+name = "izel-collectives"
+account_id = "2a1e36251e9ccb78675c19a6a5496fbd"
+compatibility_date = "2026-09-05"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "."
